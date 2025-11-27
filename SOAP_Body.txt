@@ -1,0 +1,46 @@
+CreateProduct:
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:spy="spyne.inventory.soap">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <spy:CreateProduct>
+      <spy:id>1</spy:id>
+      <spy:name>Laptop</spy:name>
+      <spy:quantity>10</spy:quantity>
+      <spy:price>1200.00</spy:price>
+    </spy:CreateProduct>
+  </soapenv:Body>
+</soapenv:Envelope>
+
+GetProduct:
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:spy="spyne.inventory.soap">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <spy:GetProduct>
+      <spy:id>1</spy:id>
+    </spy:GetProduct>
+  </soapenv:Body>
+</soapenv:Envelope>
+
+
+UpdateProduct:
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:spy="spyne.inventory.soap">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <spy:UpdateProduct>
+      <spy:id>1</spy:id>
+      <spy:name>Ultrabook</spy:name>
+      <spy:quantity>12</spy:quantity>
+      <spy:price>1299.99</spy:price>
+    </spy:UpdateProduct>
+  </soapenv:Body>
+</soapenv:Envelope>
+
+DeleteProduct:
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:spy="spyne.inventory.soap">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <spy:DeleteProduct>
+      <spy:id>1</spy:id>
+    </spy:DeleteProduct>
+  </soapenv:Body>
+</soapenv:Envelope>
